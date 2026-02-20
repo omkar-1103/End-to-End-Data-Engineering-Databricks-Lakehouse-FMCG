@@ -1,0 +1,16 @@
+customer_id,customer,market,platform,channel
+C001,BigBasket,India,Online,Ecommerce
+C002,DMart,Mumbai,Offline,Retail
+C003,Flipkart,India,Online,Ecommerce
+C004,Amazon,India,Online,Ecommerce
+C005,Metro Cash & Carry,Bangalore,Offline,Wholesale
+C006,Spencer's Retail,Kolkata,Offline,Retail
+C007,Zepto,India,Online,QuickCommerce
+C008,Blinkit,India,Online,QuickCommerce
+C009,More Supermarket,Delhi,Offline,Retail
+C010,DMart ,Mumbai,Offline,Retail
+C011,Flipkart,india,Online,Ecommerce
+C012,,Chennai,Offline,Retail
+C013,Amazon,India,Onlne,Ecommerce
+C014,BigBasket,India,Online,
+C015,Spencers Retail,Kolkata,Offline,Retail
